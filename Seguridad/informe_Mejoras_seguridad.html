@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Mejoras de Seguridad - Fundación Vittal</title>
+    <style>
+        /* BASE / NEO-CLASSICAL MINIMALISM SETUP */
+        :root {
+            --bg-color: #0d0f12;
+            --text-color: #e2e8f0;
+            --accent-color: #00ff66; /* Verde terminal para estados solucionados */
+            --warning-color: #ffb703; /* Amarillo/Naranja de riesgo medio */
+            --border-color: #262930;
+            --card-bg: #13161c;
+            --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            --font-mono: 'Courier New', Courier, monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid var(--border-color);
+            background: linear-gradient(180deg, #11141a 0%, #0d0f12 100%);
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+
+        /* DETALLES DE INFLUENCIA RETRO-FUTURISTA INDUSTRIAL */
+        .container::before {
+            content: "SECURITY REPORT // ID: 2026-VITTAL";
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            color: #4a5568;
+            letter-spacing: 2px;
+        }
+
+        /* HEADERS */
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 300;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+            margin-bottom: 1rem;
+            color: #ffffff;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: "■ ";
+            color: var(--warning-color);
+            margin-right: 8px;
+            font-size: 0.9rem;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            color: #cbd5e1;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #94a3b8;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* METADATA BLOCK (NEO-CLASSIC DATA ALIGNMENT) */
+        .meta-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            padding: 1rem;
+            background-color: rgba(255,255,255,0.02);
+            border-left: 3px solid var(--border-color);
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+        }
+
+        .meta-item span {
+            display: block;
+            color: #64748b;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+        }
+
+        /* EXECUTIVE SUMMARY */
+        .resumen-ejecutivo {
+            background-color: var(--card-bg);
+            border: 1px dashed var(--border-color);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 2px;
+        }
+
+        .resumen-ejecutivo p {
+            color: #cbd5e1;
+            margin-bottom: 0;
+        }
+
+        /* DIVIDER */
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, var(--border-color) 0%, rgba(0,0,0,0) 100%);
+            margin: 2.5rem 0;
+        }
+
+        /* BULLET POINTS & LISTS */
+        ul {
+            list-style: none;
+            margin-bottom: 1.25rem;
+            padding-left: 0.5rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            color: #94a3b8;
+        }
+
+        li::before {
+            content: "›";
+            position: absolute;
+            left: 0;
+            color: var(--warning-color);
+            font-weight: bold;
+        }
+
+        /* SUB-LISTS (SOLUTIONS) */
+        li ul {
+            margin-top: 0.5rem;
+            margin-bottom: 0;
+        }
+
+        li ul li::before {
+            content: "◦";
+            color: var(--accent-color);
+        }
+
+        /* BADGES FOR STATUS AND RISK */
+        .badge {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 2px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .badge-risk {
+            background-color: rgba(255, 183, 3, 0.1);
+            color: var(--warning-color);
+            border: 1px solid rgba(255, 183, 3, 0.3);
+        }
+
+        .badge-success {
+            background-color: rgba(0, 255, 102, 0.1);
+            color: var(--accent-color);
+            border: 1px solid rgba(0, 255, 102, 0.3);
+        }
+
+        .vuln-meta {
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        /* IN-LINE TECHNICAL CODES */
+        code {
+            font-family: var(--font-mono);
+            background-color: #1e222b;
+            color: #f1f5f9;
+            padding: 0.1rem 0.4rem;
+            font-size: 0.85rem;
+            border-radius: 3px;
+            border: 1px solid #2e3440;
+        }
+
+        /* FALSIFICACIONES / FALSE POSITIVES SECTION ADJUSTMENT */
+        .falsos-positivos h2::before {
+            color: #64748b;
+        }
+
+        .falsos-positivos li::before {
+            color: #64748b;
+        }
+
+        /* RESPONSIVE STRUCTURE */
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem 0;
+            }
+            .container {
+                padding: 1.5rem 1rem;
+                border: none;
+            }
+            h1 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Informe de Mejoras de Seguridad y Mitigación de Vulnerabilidades</h1>
+        
+        <div class="meta-box">
+            <div class="meta-item">
+                <span>Proyecto</span>
+                <strong>Fundación Vittal - Landing Page</strong>
+            </div>
+            <div class="meta-item">
+                <span>Fecha</span>
+                <strong>26 de Mayo de 2026</strong>
+            </div>
+            <div class="meta-item">
+                <span>Herramienta de Auditoría</span>
+                <strong>OWASP ZAP (v2.17.0)</strong>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="resumen-ejecutivo">
+            <h3>Resumen Ejecutivo</h3>
+            <p>Tras someter el sitio web a múltiples escaneos de seguridad pasiva e intrusiva utilizando OWASP ZAP, se identificaron y resolvieron diversas configuraciones permisivas y vulnerabilidades potenciales categorizadas con un <strong>Riesgo Medio</strong>. El resultado final es una aplicación web endurecida ("hardened") que cumple con estrictos estándares de seguridad de producción, sin comprometer el rendimiento (Core Web Vitals).</p>
+            <p style="margin-top: 0.8rem;">A continuación se detalla el historial de hallazgos y las acciones correctivas aplicadas en la base de código y en la capa de despliegue (Vercel).</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>1. Integridad de Recursos Secundarios (SRI) en Tipografías Externas</h2>
+            
+            <div class="vuln-meta">
+                <span class="badge badge-risk">Riesgo Inicial: Medio</span>
+                <span class="badge badge-success">Estado: Solucionado al 100%</span>
+            </div>
+
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> El sitio cargaba hojas de estilo dinámicas desde servidores externos (<code>fonts.googleapis.com</code>) sin un hash de integridad (SRI). Esto exponía el proyecto a un ataque de inyección de código si la red de distribución (CDN) de terceros era comprometida.</li>
+                <li><strong>Solución Implementada:</strong>
+                    <ul>
+                        <li>Se eliminó por completo la dependencia de servicios de fuentes externos.</li>
+                        <li>Se descargaron los archivos variables <code>.woff2</code> de la tipografía "Outfit" y se auto-hospedaron localmente en el directorio <code>public/fonts/</code>.</li>
+                        <li>Se declararon reglas locales <code>@font-face</code> en <code>src/style.css</code>.</li>
+                    </ul>
+                </li>
+                <li><strong>Estado Final:</strong> <strong>Solucionado al 100%.</strong> Al servir las tipografías desde el mismo dominio de origen, se elimina el riesgo de inyecciones externas y se mejora el tiempo de carga.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Endurecimiento de la Política de Seguridad de Contenido (CSP)</h2>
+            
+            <div class="vuln-meta">
+                <span class="badge badge-risk">Riesgo Inicial: Medio</span>
+                <span class="badge badge-success">Estado: Solucionado al 100%</span>
+            </div>
+
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> El reporte detectó que la directiva <code>style-src</code> no estaba completamente restringida o requería ajustes para prevenir la inyección de estilos maliciosos. Previamente, el HTML utilizaba atributos <code>style="..."</code> en línea, lo cual viola políticas CSP estrictas (que bloquean <code>unsafe-inline</code>).</li>
+                <li><strong>Solución Implementada:</strong>
+                    <ul>
+                        <li>Se reestructuró el HTML (<code>index.html</code>) para eliminar <strong>todos</strong> los estilos en línea (<code>style="..."</code>). Ejemplos incluyen el contenedor del logo (<code>.logo</code>) y los bloques de texto de información general (<code>.info-general</code>).</li>
+                        <li>Todos los estilos visuales fueron trasladados a clases semánticas en <code>src/style.css</code>.</li>
+                        <li>En <code>vercel.json</code>, la cabecera <code>Content-Security-Policy</code> fue restringida drásticamente:
+                            <ul>
+                                <li><code>style-src 'self'</code> (Se eliminaron las excepciones a dominios de Google).</li>
+                                <li><code>font-src 'self'</code> (Se eliminaron las excepciones a dominios de Google).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><strong>Estado Final:</strong> <strong>Solucionado al 100%.</strong> El sitio ahora opera bajo una CSP estricta que impide cualquier ejecución en línea de scripts o estilos no autorizados.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Restricción de Recursos Cruzados (CORS)</h2>
+            
+            <div class="vuln-meta">
+                <span class="badge badge-risk">Riesgo Inicial: Medio</span>
+                <span class="badge badge-success">Estado: Solucionado al 100%</span>
+            </div>
+
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> Los recursos estáticos generados por el empaquetador (<code>/assets/index-*.css</code>) estaban siendo servidos con la cabecera permisiva predeterminada <code>Access-Control-Allow-Origin: *</code>, lo que permitía a dominios de terceros leer arbitrariamente los activos del sitio.</li>
+                <li><strong>Solución Implementada:</strong>
+                    <ul>
+                        <li>En la configuración de enrutamiento (<code>vercel.json</code>), se sobrescribió explícitamente el comodín de Vercel para las rutas <code>/assets/(.*)</code> y <code>/fonts/(.*)</code>.</li>
+                        <li>Se forzó la cabecera <code>Access-Control-Allow-Origin: https://www.fundacionvittal.org.ar</code>.</li>
+                        <li>Se actualizó la cabecera global a <code>Cross-Origin-Resource-Policy: same-origin</code> para el aislamiento máximo.</li>
+                    </ul>
+                </li>
+                <li><strong>Estado Final:</strong> <strong>Solucionado al 100%.</strong> Los activos del sitio ya no pueden ser embebidos o leídos mediante solicitudes XHR/Fetch desde orígenes no autorizados.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Control de Caché en Rutas Sensibles</h2>
+            
+            <div class="vuln-meta">
+                <span class="badge badge-risk" style="color: #64748b; background: rgba(100,116,139,0.1); border-color: rgba(100,116,139,0.3);">Riesgo Inicial: Informativo</span>
+                <span class="badge badge-success">Estado: Solucionado al 100%</span>
+            </div>
+
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> El escáner advirtió sobre la falta de directivas estrictas de caché en la página principal, lo cual podría permitir que proxies compartidos guarden respuestas HTML indefinidamente.</li>
+                <li><strong>Solución Implementada:</strong>
+                    <ul>
+                        <li>Se aislaron las rutas estructurales <code>/</code> y <code>/index.html</code> en <code>vercel.json</code>.</li>
+                        <li>Se aplicaron cabeceras estrictas de prevención de almacenamiento:
+                            <ul>
+                                <li><code>Cache-Control: no-cache, no-store, must-revalidate</code></li>
+                                <li><code>Pragma: no-cache</code></li>
+                                <li><code>Expires: 0</code></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><strong>Estado Final:</strong> <strong>Solucionado al 100%.</strong> El marco estructural de la aplicación web forzará siempre a los navegadores a solicitar la última versión al servidor.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="falsos-positivos">
+            <h2>5. Análisis de Falsos Positivos y Avisos Informativos</h2>
+            <p>Durante la auditoría, ZAP marcó ciertos elementos bajo un nivel de riesgo "Informativo" que, tras ser analizados, resultaron ser comportamientos esperados y seguros de la infraestructura:</p>
+            
+            <ul>
+                <li><strong>Aviso "Recuperado de la Caché" en Archivos Estáticos:</strong> ZAP detectó la cabecera <code>Age</code> en los archivos CSS y JS de la ruta <code>/assets/</code>. Esto es intencionado y <strong>no es una vulnerabilidad</strong>. Es el comportamiento esperado de la red CDN (Edge Cache) de Vercel, necesaria para garantizar el alto rendimiento global del sitio web en la entrega de recursos que no manejan información sensible ni datos de usuarios.</li>
+                <li><strong>Aviso "Comentarios Sospechosos":</strong> ZAP identificó la palabra <code>FROM</code> en el código. Esto provino de un script empaquetado de análisis de tráfico (Vercel Analytics). No existía ninguna exposición real de bases de datos o código fuente confidencial en los comentarios.</li>
+            </ul>
+        </section>
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,2769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP por Informe de Escaneo Checkmarx</title>
+<link
+	href="2026-05-20-ZAP-Report-fundacion/normalize/normalize.css" rel="stylesheet">
+<link
+	href="2026-05-20-ZAP-Report-fundacion/themes/original/main.css" rel="stylesheet">
+<link
+	href="2026-05-20-ZAP-Report-fundacion/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP por Informe de Escaneo Checkmarx</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="2026-05-20-ZAP-Report-fundacion/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on mié 20 may 2026, at 21:06:52</span>
+		</p>
+		<p>ZAP Versión: 2.17.0</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(1)</span></a></li>
+							
+							
+							  
+							 
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-1"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Baja</span> <span>(2)</span></a></li>
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">https://www.fundacionvittal.org.ar</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">Alto</span>, <span class="risk-level">Medio</span>, <span class="risk-level">Bajo</span>, <span class="risk-level">Informativo</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span>, <span class="confidence-level">Falso positivo</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">Confirmado por Usuario</th>
+							<th scope="col">Alta</th>
+							<th scope="col">Media</th>
+							<th scope="col">Baja</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">Alto</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medio</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span class="additional-info-percentages">(42,9 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Bajo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informativo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>4</span><br> <span class="additional-info-percentages">(57,1 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(42,9 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>7</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>Alto</span><br>  <span
+									class="additional-info-percentages">(= Alto)</span>  
+							</th>
+							<th scope="col">
+								<span>Medio</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medio)</span> 
+							</th>
+							<th scope="col">
+								<span>Bajo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Bajo)</span> 
+							</th>
+							<th scope="col">
+								<span>Informativo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informativo)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">https://www.fundacionvittal.org.ar</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(3)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(3)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(7)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">CSP: style-src unsafe-inline</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Configuración Incorrecta Cross-Domain</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(71,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Sub Resource Integrity Attribute Missing</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(42,9 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-3">Aplicación Web Moderna</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-4">Divulgación de información - Comentarios sospechosos</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-5">Recuperado de la Caché</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(71,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-6">Reexaminar las Directivas de Control de Caché</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>7</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Reason</th>
+						<th scope="col">Site</th>
+						<th scope="col">Description</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Low</div>
+						</td>
+						<td>
+							<div>Warning</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP warnings logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>4   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>28 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>24 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>48 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type application/javascript</div>
+						</td>
+						<td align="center">
+							<div>12 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/svg+xml</div>
+						</td>
+						<td align="center">
+							<div>12 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/webp</div>
+						</td>
+						<td align="center">
+							<div>12 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/css</div>
+						</td>
+						<td align="center">
+							<div>12 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>12 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/plain</div>
+						</td>
+						<td align="center">
+							<div>37 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>8   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>8 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				
+				
+				<li id="alerts--risk-2-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">CSP: style-src unsafe-inline</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Content Security Policy (CSP) es una capa de seguridad añadida que ayuda a detectar y mitigar ciertos tipos de ataques. Incluyendo (pero no limitado a) Cross Site Scripting (XSS), y ataques de inyección de datos. Estos ataques se utilizan, para todo, desde el robo de datos a la desfiguración de sitios o la distribución de malware. CSP proporciona un conjunto de cabeceras HTTP estándar que permiten a los propietarios de sitios web declarar las fuentes de contenido aprobadas que los navegadores deberían poder cargar en esa página. Los tipos cubiertos son JavaScript, CSS, marcos HTML, fuentes, imágenes y objetos incrustables como applets Java, ActiveX y archivos de audio y vídeo.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>style-src incluye unsafe-inline.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (254 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/ HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1207 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383944
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 8598
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/html; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;0c0c6f2063202a8daab4ffb999305071&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::hrtvc-1779321945608-b2e30f8810b1
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8598 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;/vite.svg&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Fundación Vittal - Educamos para salvar vidas. Cursos de RCP, BLS, ACLS.&quot; /&gt;
+  &lt;title&gt;Fundación Vittal | Salvando vidas, educando al futuro&lt;/title&gt;
+  &lt;!-- Google Fonts - carga diferida (no bloqueante) --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link rel=&quot;preload&quot; as=&quot;style&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot; media=&quot;print&quot; onload=&quot;this.media=&#39;all&#39;&quot;&gt;
+  &lt;noscript&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;&lt;/noscript&gt;
+  &lt;style&gt;
+    .logo img {
+      height: clamp(35px, 5vw, 55px);
+      vertical-align: middle;
+      transition: all 0.3s ease;
+      animation: heartbeat 2s infinite;
+    }
+
+    .logo a {
+      position: relative;
+      display: inline-flex;
+      overflow: hidden;
+    }
+
+    .logo a::after {
+      content: &#39;&#39;;
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-25deg);
+      animation: shine-sweep 4s infinite;
+      z-index: 2;
+    }
+
+    @keyframes shine-sweep {
+      0%, 80% { left: -100%; }
+      90% { left: 200%; }
+      100% { left: 200%; }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+      60%, 100% { transform: scale(1); }
+    }
+
+    ul.fechas-list {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+  &lt;/style&gt;
+  &lt;script type=&quot;module&quot; crossorigin src=&quot;/assets/index-BNWMmr2g.js&quot;&gt;&lt;/script&gt;
+  &lt;link rel=&quot;stylesheet&quot; crossorigin href=&quot;/assets/index-DAbjAgg4.css&quot;&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;div id=&quot;app&quot;&gt;
+    &lt;!-- Header / Nav --&gt;
+    &lt;header class=&quot;navbar&quot;&gt;
+      &lt;div class=&quot;container nav-content&quot;&gt;
+        &lt;div class=&quot;logo&quot; style=&quot;display: flex; align-items: center; gap: 1rem;&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal Logo&quot; width=&quot;200&quot; height=&quot;150&quot; /&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;nav class=&quot;nav-links&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot;&gt;Quiénes Somos&lt;/a&gt;
+          &lt;a href=&quot;#cursos&quot;&gt;Cursos y Fechas&lt;/a&gt;
+          &lt;a href=&quot;#acciones&quot;&gt;Acciones&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;div class=&quot;mobile-menu&quot;&gt;
+          &lt;span&gt;☰&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Hero Section --&gt;
+    &lt;section id=&quot;inicio&quot; class=&quot;hero&quot;
+      style=&quot;background-image: url(&#39;/42463223_2119675954960597_2585322690147516416_n.webp&#39;)&quot;&gt;
+      &lt;div class=&quot;hero-overlay&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;container hero-content&quot;&gt;
+        &lt;h1&gt;Educamos para &lt;br&gt;&lt;span&gt;Salvar Vidas&lt;/span&gt;&lt;/h1&gt;
+        &lt;p&gt;Capacitamos a profesionales y a la comunidad con los más altos estándares internacionales para crear un
+          futuro más seguro y preparado para todos.&lt;/p&gt;
+        &lt;div class=&quot;hero-buttons&quot;&gt;
+          &lt;a href=&quot;#cursos&quot; class=&quot;btn-primary&quot;&gt;Ver Cursos&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot; class=&quot;btn-secondary&quot;&gt;Nuestra Misión&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- About Section --&gt;
+    &lt;section id=&quot;quienes-somos&quot; class=&quot;about section&quot;&gt;
+      &lt;div class=&quot;container about-container&quot;&gt;
+        &lt;div class=&quot;about-text&quot;&gt;
+          &lt;h2&gt;Nuestra &lt;span class=&quot;highlight&quot;&gt;Misión&lt;/span&gt;&lt;/h2&gt;
+          &lt;p&gt;En &lt;strong&gt;Fundación Vittal&lt;/strong&gt;, creemos que la educación en salud es el pilar de una comunidad fuerte
+            y resiliente. Trabajamos incansablemente para llevar herramientas vitales, como la Reanimación
+            Cardiopulmonar (RCP), cursos BLS y ACLS.&lt;/p&gt;
+          &lt;p&gt;Nuestra visión es un mundo donde cada persona tenga el conocimiento y la confianza para actuar en una
+            emergencia y salvar una vida.&lt;/p&gt;
+          &lt;div class=&quot;stats&quot;&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+5000&lt;/h3&gt;
+              &lt;p&gt;Alumnos capacitados&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;120&lt;/h3&gt;
+              &lt;p&gt;Escuelas visitadas&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+50&lt;/h3&gt;
+              &lt;p&gt;Profesionales voluntarios&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;about-image&quot;&gt;
+          &lt;img src=&quot;/42697472_2119675948293931_6788080689024598016_n.webp&quot; alt=&quot;Equipo de Fundación Vittal&quot; width=&quot;750&quot; height=&quot;422&quot; loading=&quot;lazy&quot;&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Cursos Section --&gt;
+    &lt;section id=&quot;cursos&quot; class=&quot;section bg-light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Cursos y &lt;span class=&quot;highlight&quot;&gt;Capacitaciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+
+
+
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/getapp.webp&#39;);&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Soporte Vital Cardiovascular Avanzado (ACLS)&lt;/h3&gt;
+              &lt;p&gt;&lt;strong&gt;Fechas Disponibles (Viernes 9-18hs y Sábados 9-13hs):&lt;/strong&gt;&lt;/p&gt;
+              &lt;ul class=&quot;fechas-list&quot;&gt;
+                &lt;li&gt;15 y 16 de Marzo&lt;/li&gt;
+                &lt;li&gt;26 y 27 de Abril&lt;/li&gt;
+                &lt;li&gt;12 y 13 de Julio&lt;/li&gt;
+                &lt;li&gt;23 y 24 de Agosto&lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;p&gt;&lt;strong&gt;Requisitos:&lt;/strong&gt; Ser médico o enfermero de áreas críticas. Incluye certificación AHA.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;div
+          style=&quot;text-align: center; margin-top: 3rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-sm);&quot;&gt;
+          &lt;h3 style=&quot;color: var(--secondary); margin-bottom: 1rem;&quot;&gt;Información General&lt;/h3&gt;
+          &lt;p&gt;&lt;strong&gt;Lugar de dictado:&lt;/strong&gt; Fundación vittal. Av. Alvarez Thomas 1154, C.A.B.A.&lt;/p&gt;
+          &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Para mayor información contactarse al &lt;strong&gt;4556-2000&lt;/strong&gt;.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Actions Section --&gt;
+    &lt;section id=&quot;acciones&quot; class=&quot;actions section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Otras &lt;span class=&quot;highlight&quot;&gt;Acciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/483530307_1155900682990810_6432455247333604473_n.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;RCP en las Escuelas&lt;/h3&gt;
+              &lt;p&gt;Llevamos a nuestros profesionales a las aulas para enseñar reanimación cardiopulmonar a estudiantes de
+                forma interactiva.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/shutterstock.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Jornadas Comunitarias&lt;/h3&gt;
+              &lt;p&gt;Eventos en la comunidad para promover hábitos de vida saludables y prevención de enfermedades.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+
+
+    &lt;!-- Footer --&gt;
+    &lt;footer class=&quot;footer&quot;&gt;
+      &lt;div class=&quot;container footer-content&quot;&gt;
+        &lt;div class=&quot;footer-brand&quot;&gt;
+          &lt;div style=&quot;display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap;&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal&quot; width=&quot;200&quot; height=&quot;130&quot; loading=&quot;lazy&quot;
+              style=&quot;height: clamp(80px, 12vw, 130px); filter: brightness(0) invert(1);&quot; /&gt;
+            &lt;a href=&quot;https://www.vittal.com.ar/mkt-mailings/2026/resolucion/documento-fundacion.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+              style=&quot;font-size: 0.85rem; font-weight: 600; color: white; padding: 0.3rem 0.7rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.6);&quot;&gt;Resolución Particular IGJ N° 952&lt;/a&gt;
+          &lt;/div&gt;
+          &lt;p&gt;Educando para salvar vidas.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;footer-links&quot;&gt;
+          &lt;p&gt;&amp;copy; 2026 Fundación Vittal. Todos los derechos reservados.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>Content-Security-Policy</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que su servidor web, servidor de aplicación, balanceador de carga, etc. está configurado apropiadamente para establecer la cabecera de Política de Seguridad de Contenido.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Sub Resource Integrity Attribute Missing</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/345.html">CWE-345</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The integrity attribute is missing on a script or link tag served by an external server. The integrity tag prevents an attacker who have gained access to this server from injecting a malicious content.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (254 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/ HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1207 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383944
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 8598
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/html; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;0c0c6f2063202a8daab4ffb999305071&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::hrtvc-1779321945608-b2e30f8810b1
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8598 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;/vite.svg&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Fundación Vittal - Educamos para salvar vidas. Cursos de RCP, BLS, ACLS.&quot; /&gt;
+  &lt;title&gt;Fundación Vittal | Salvando vidas, educando al futuro&lt;/title&gt;
+  &lt;!-- Google Fonts - carga diferida (no bloqueante) --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link rel=&quot;preload&quot; as=&quot;style&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot; media=&quot;print&quot; onload=&quot;this.media=&#39;all&#39;&quot;&gt;
+  &lt;noscript&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;&lt;/noscript&gt;
+  &lt;style&gt;
+    .logo img {
+      height: clamp(35px, 5vw, 55px);
+      vertical-align: middle;
+      transition: all 0.3s ease;
+      animation: heartbeat 2s infinite;
+    }
+
+    .logo a {
+      position: relative;
+      display: inline-flex;
+      overflow: hidden;
+    }
+
+    .logo a::after {
+      content: &#39;&#39;;
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-25deg);
+      animation: shine-sweep 4s infinite;
+      z-index: 2;
+    }
+
+    @keyframes shine-sweep {
+      0%, 80% { left: -100%; }
+      90% { left: 200%; }
+      100% { left: 200%; }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+      60%, 100% { transform: scale(1); }
+    }
+
+    ul.fechas-list {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+  &lt;/style&gt;
+  &lt;script type=&quot;module&quot; crossorigin src=&quot;/assets/index-BNWMmr2g.js&quot;&gt;&lt;/script&gt;
+  &lt;link rel=&quot;stylesheet&quot; crossorigin href=&quot;/assets/index-DAbjAgg4.css&quot;&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;div id=&quot;app&quot;&gt;
+    &lt;!-- Header / Nav --&gt;
+    &lt;header class=&quot;navbar&quot;&gt;
+      &lt;div class=&quot;container nav-content&quot;&gt;
+        &lt;div class=&quot;logo&quot; style=&quot;display: flex; align-items: center; gap: 1rem;&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal Logo&quot; width=&quot;200&quot; height=&quot;150&quot; /&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;nav class=&quot;nav-links&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot;&gt;Quiénes Somos&lt;/a&gt;
+          &lt;a href=&quot;#cursos&quot;&gt;Cursos y Fechas&lt;/a&gt;
+          &lt;a href=&quot;#acciones&quot;&gt;Acciones&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;div class=&quot;mobile-menu&quot;&gt;
+          &lt;span&gt;☰&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Hero Section --&gt;
+    &lt;section id=&quot;inicio&quot; class=&quot;hero&quot;
+      style=&quot;background-image: url(&#39;/42463223_2119675954960597_2585322690147516416_n.webp&#39;)&quot;&gt;
+      &lt;div class=&quot;hero-overlay&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;container hero-content&quot;&gt;
+        &lt;h1&gt;Educamos para &lt;br&gt;&lt;span&gt;Salvar Vidas&lt;/span&gt;&lt;/h1&gt;
+        &lt;p&gt;Capacitamos a profesionales y a la comunidad con los más altos estándares internacionales para crear un
+          futuro más seguro y preparado para todos.&lt;/p&gt;
+        &lt;div class=&quot;hero-buttons&quot;&gt;
+          &lt;a href=&quot;#cursos&quot; class=&quot;btn-primary&quot;&gt;Ver Cursos&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot; class=&quot;btn-secondary&quot;&gt;Nuestra Misión&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- About Section --&gt;
+    &lt;section id=&quot;quienes-somos&quot; class=&quot;about section&quot;&gt;
+      &lt;div class=&quot;container about-container&quot;&gt;
+        &lt;div class=&quot;about-text&quot;&gt;
+          &lt;h2&gt;Nuestra &lt;span class=&quot;highlight&quot;&gt;Misión&lt;/span&gt;&lt;/h2&gt;
+          &lt;p&gt;En &lt;strong&gt;Fundación Vittal&lt;/strong&gt;, creemos que la educación en salud es el pilar de una comunidad fuerte
+            y resiliente. Trabajamos incansablemente para llevar herramientas vitales, como la Reanimación
+            Cardiopulmonar (RCP), cursos BLS y ACLS.&lt;/p&gt;
+          &lt;p&gt;Nuestra visión es un mundo donde cada persona tenga el conocimiento y la confianza para actuar en una
+            emergencia y salvar una vida.&lt;/p&gt;
+          &lt;div class=&quot;stats&quot;&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+5000&lt;/h3&gt;
+              &lt;p&gt;Alumnos capacitados&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;120&lt;/h3&gt;
+              &lt;p&gt;Escuelas visitadas&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+50&lt;/h3&gt;
+              &lt;p&gt;Profesionales voluntarios&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;about-image&quot;&gt;
+          &lt;img src=&quot;/42697472_2119675948293931_6788080689024598016_n.webp&quot; alt=&quot;Equipo de Fundación Vittal&quot; width=&quot;750&quot; height=&quot;422&quot; loading=&quot;lazy&quot;&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Cursos Section --&gt;
+    &lt;section id=&quot;cursos&quot; class=&quot;section bg-light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Cursos y &lt;span class=&quot;highlight&quot;&gt;Capacitaciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+
+
+
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/getapp.webp&#39;);&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Soporte Vital Cardiovascular Avanzado (ACLS)&lt;/h3&gt;
+              &lt;p&gt;&lt;strong&gt;Fechas Disponibles (Viernes 9-18hs y Sábados 9-13hs):&lt;/strong&gt;&lt;/p&gt;
+              &lt;ul class=&quot;fechas-list&quot;&gt;
+                &lt;li&gt;15 y 16 de Marzo&lt;/li&gt;
+                &lt;li&gt;26 y 27 de Abril&lt;/li&gt;
+                &lt;li&gt;12 y 13 de Julio&lt;/li&gt;
+                &lt;li&gt;23 y 24 de Agosto&lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;p&gt;&lt;strong&gt;Requisitos:&lt;/strong&gt; Ser médico o enfermero de áreas críticas. Incluye certificación AHA.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;div
+          style=&quot;text-align: center; margin-top: 3rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-sm);&quot;&gt;
+          &lt;h3 style=&quot;color: var(--secondary); margin-bottom: 1rem;&quot;&gt;Información General&lt;/h3&gt;
+          &lt;p&gt;&lt;strong&gt;Lugar de dictado:&lt;/strong&gt; Fundación vittal. Av. Alvarez Thomas 1154, C.A.B.A.&lt;/p&gt;
+          &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Para mayor información contactarse al &lt;strong&gt;4556-2000&lt;/strong&gt;.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Actions Section --&gt;
+    &lt;section id=&quot;acciones&quot; class=&quot;actions section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Otras &lt;span class=&quot;highlight&quot;&gt;Acciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/483530307_1155900682990810_6432455247333604473_n.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;RCP en las Escuelas&lt;/h3&gt;
+              &lt;p&gt;Llevamos a nuestros profesionales a las aulas para enseñar reanimación cardiopulmonar a estudiantes de
+                forma interactiva.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/shutterstock.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Jornadas Comunitarias&lt;/h3&gt;
+              &lt;p&gt;Eventos en la comunidad para promover hábitos de vida saludables y prevención de enfermedades.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+
+
+    &lt;!-- Footer --&gt;
+    &lt;footer class=&quot;footer&quot;&gt;
+      &lt;div class=&quot;container footer-content&quot;&gt;
+        &lt;div class=&quot;footer-brand&quot;&gt;
+          &lt;div style=&quot;display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap;&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal&quot; width=&quot;200&quot; height=&quot;130&quot; loading=&quot;lazy&quot;
+              style=&quot;height: clamp(80px, 12vw, 130px); filter: brightness(0) invert(1);&quot; /&gt;
+            &lt;a href=&quot;https://www.vittal.com.ar/mkt-mailings/2026/resolucion/documento-fundacion.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+              style=&quot;font-size: 0.85rem; font-weight: 600; color: white; padding: 0.3rem 0.7rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.6);&quot;&gt;Resolución Particular IGJ N° 952&lt;/a&gt;
+          &lt;/div&gt;
+          &lt;p&gt;Educando para salvar vidas.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;footer-links&quot;&gt;
+          &lt;p&gt;&amp;copy; 2026 Fundación Vittal. Todos los derechos reservados.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;link rel=&quot;preload&quot; as=&quot;style&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Provide a valid integrity attribute to the tag.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Configuración Incorrecta Cross-Domain</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets/index-DAbjAgg4.css</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/264.html">CWE-264</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La carga de datos del navegador web puede ser posible, debido a una mala configuración de Cross Origin Resource Sharing (CORS) en el servidor web.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>La configuración incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuración errónea podría ser utilizada por un atacante para acceder a datos que están disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (325 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets/index-DAbjAgg4.css HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1237 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383943
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline; filename=&quot;index-DAbjAgg4.css&quot;
+Content-Length: 6406
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/css; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;10aa45c5a405330deabe6e551f135deb&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::6jncl-1779321945732-586857f224ae
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6406 bytes)</summary>
+				
+				<pre><code>:root{--primary:#0055b8;--primary-hover:#003e85;--secondary:#1d3557;--secondary-hover:#457b9d;--accent:#a8dadc;--bg-color:#fff;--bg-light:#f8f9fa;--text-main:#2b2d42;--text-muted:#6c757d;--font-family:&quot;Outfit&quot;, system-ui, -apple-system, sans-serif;--border-radius:12px;--border-radius-lg:24px;--transition:all .3s cubic-bezier(.25, .8, .25, 1);--shadow-sm:0 4px 6px #0000000d;--shadow-md:0 10px 20px #00000014;--shadow-lg:0 20px 40px #0000001f}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-family);color:var(--text-main);background-color:var(--bg-color);line-height:1.6;overflow-x:hidden}h1,h2,h3,h4{font-weight:800;line-height:1.2}p{color:var(--text-muted);font-size:1.1rem;font-weight:400}a{color:inherit;transition:var(--transition);text-decoration:none}img{max-width:100%;height:auto;display:block}.container{width:90%;max-width:1200px;margin:0 auto}.section{padding:5rem 0}.bg-light{background-color:var(--bg-light)}.section-title{text-align:center;margin-bottom:3rem;font-size:2.5rem}.highlight{color:var(--primary)}.text-gradient{background:linear-gradient(135deg, var(--primary) 0%, #ff6b6b 100%);-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}.btn-primary,.btn-secondary{cursor:pointer;text-align:center;transition:var(--transition);border:none;border-radius:50px;padding:.8rem 1.8rem;font-weight:600;display:inline-block}.btn-primary{background-color:var(--primary);color:#fff;box-shadow:0 4px 15px #0055b84d}.btn-primary:hover{background-color:var(--primary-hover);transform:translateY(-2px);box-shadow:0 6px 20px #0055b866}.btn-secondary{color:#fff;background-color:#0000;border:2px solid #fff}.btn-secondary:hover{color:var(--text-main);background-color:#fff;transform:translateY(-2px)}.w-100{width:100%}.navbar{z-index:1000;width:100%;box-shadow:var(--shadow-sm);transition:var(--transition);background:#fffffffa;padding:1rem 0;position:fixed;top:0;left:0}.navbar .logo-text{color:var(--secondary)}.nav-content{justify-content:space-between;align-items:center;display:flex}.logo-text{color:#fff;letter-spacing:-.5px;transition:var(--transition);font-size:1.5rem;font-weight:800}.logo-highlight{color:var(--primary)}.nav-links{align-items:center;gap:2rem;display:flex}.nav-links a{color:var(--secondary);text-transform:uppercase;letter-spacing:.5px;font-size:.85rem;font-weight:700}.nav-links a:hover{opacity:1;color:var(--primary)}.mobile-menu{color:var(--secondary);cursor:pointer;font-size:1.8rem;display:none}.hero{background-image:url(/hero.png);background-position:50%;background-size:cover;background-attachment:fixed;align-items:center;min-height:100vh;padding-top:clamp(80px,12vw,120px);display:flex;position:relative}.hero-overlay{background:linear-gradient(135deg,#1d3557e6 0%,#1d355766 100%);position:absolute;inset:0}.hero-content{z-index:2;color:#fff;max-width:800px;position:relative}.hero h1{margin-bottom:1.5rem;font-size:4.5rem;animation:1s ease-out fadeInUp}.hero p{color:#e9ecef;margin-bottom:2.5rem;font-size:1.3rem;animation:1s ease-out .2s both fadeInUp}.hero-buttons{gap:1rem;animation:1s ease-out .4s both fadeInUp;display:flex}@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.about-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.about-text h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.about-text p{margin-bottom:1.5rem}.stats{border-top:1px solid #dee2e6;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem;padding-top:2.5rem;display:grid}.stat-item h3{color:var(--primary);margin-bottom:.2rem;font-size:2.2rem}.stat-item p{margin:0;font-size:.9rem}.about-image{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.about-image img{transition:transform .5s}.about-image:hover img{transform:scale(1.05)}.cards-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}.card{border-radius:var(--border-radius);box-shadow:var(--shadow-sm);transition:var(--transition);background:#fff;flex-direction:column;height:100%;display:flex;overflow:hidden}.card:hover{box-shadow:var(--shadow-md);transform:translateY(-10px)}.card-img{background-position:50%;background-size:cover;height:220px}.card-content{flex-direction:column;flex-grow:1;padding:2rem;display:flex}.card-content h3{color:var(--secondary);margin-bottom:1rem;font-size:1.5rem}.card-content p{flex-grow:1;margin-bottom:1.5rem}.card-link{color:var(--primary);align-items:center;font-weight:600;display:inline-flex}.card-link:hover{color:var(--primary-hover);transform:translate(5px)}.contact-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.contact-info h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.social-links{margin-top:2rem}.social-btn{background:var(--bg-light);border-radius:var(--border-radius);color:#1877f2;box-shadow:var(--shadow-sm);align-items:center;gap:.8rem;padding:1rem 1.5rem;font-weight:600;display:inline-flex}.social-btn:hover{box-shadow:var(--shadow-md);background:#fff;transform:translateY(-3px)}.contact-form{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);background:#fff;padding:2.5rem}.form-group{margin-bottom:1.5rem}.form-group label{color:var(--secondary);margin-bottom:.5rem;font-weight:600;display:block}.form-group input,.form-group textarea{border-radius:var(--border-radius);width:100%;transition:var(--transition);border:1px solid #ced4da;padding:1rem;font-family:inherit;font-size:1rem}.form-group input:focus,.form-group textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px #e639461a}.footer{background-color:var(--secondary);color:#fff;text-align:center;padding:3rem 0}.footer-brand .logo-text{color:#fff}.footer-brand p{color:#f8f9fa;margin-top:.5rem;margin-bottom:1rem}.footer-links p{color:#f8f9fa;font-size:.9rem}@media (width&lt;=992px){.hero h1{font-size:3.5rem}.about-container,.contact-container{grid-template-columns:1fr;gap:3rem}}@media (width&lt;=768px){.nav-links{background:#fff;flex-direction:column;gap:1.5rem;width:100%;padding:1.5rem 0;display:none;position:absolute;top:100%;left:0;box-shadow:0 10px 20px #0000001a}.nav-links.active{display:flex}.mobile-menu{display:block}.hero h1{font-size:2.8rem}.hero-buttons{flex-direction:column}.stats{text-align:center;grid-template-columns:1fr}}
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Access-Control-Allow-Origin: *</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que los datos confidenciales no estén disponibles de forma no autenticada (por ejemplo, mediante listas blancas de direcciones IP).</p>
+
+<p>Configure el encabezado HTTP &quot;Access-Control-Allow-Origin&quot; a un conjunto más restrictivo de dominios, o elimine todos los encabezados CORS por completo, para permitir que el navegador web aplique la Política del Mismo Origen (SOP) de una manera más restrictiva.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-3">Aplicación Web Moderna</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La aplicación parece ser una aplicación web moderna. Si necesita explorarla automáticamente, el Ajax Spider puede ser más eficaz que el estándar.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Se ha encontrado una etiqueta noScript, lo que indica que la aplicación funciona de forma diferente con JavaScript activado que cuando no lo está.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (254 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/ HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1207 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383944
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 8598
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/html; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;0c0c6f2063202a8daab4ffb999305071&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::gghjp-1779321945551-49dbadbad619
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8598 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;/vite.svg&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Fundación Vittal - Educamos para salvar vidas. Cursos de RCP, BLS, ACLS.&quot; /&gt;
+  &lt;title&gt;Fundación Vittal | Salvando vidas, educando al futuro&lt;/title&gt;
+  &lt;!-- Google Fonts - carga diferida (no bloqueante) --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link rel=&quot;preload&quot; as=&quot;style&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot; media=&quot;print&quot; onload=&quot;this.media=&#39;all&#39;&quot;&gt;
+  &lt;noscript&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;&lt;/noscript&gt;
+  &lt;style&gt;
+    .logo img {
+      height: clamp(35px, 5vw, 55px);
+      vertical-align: middle;
+      transition: all 0.3s ease;
+      animation: heartbeat 2s infinite;
+    }
+
+    .logo a {
+      position: relative;
+      display: inline-flex;
+      overflow: hidden;
+    }
+
+    .logo a::after {
+      content: &#39;&#39;;
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-25deg);
+      animation: shine-sweep 4s infinite;
+      z-index: 2;
+    }
+
+    @keyframes shine-sweep {
+      0%, 80% { left: -100%; }
+      90% { left: 200%; }
+      100% { left: 200%; }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+      60%, 100% { transform: scale(1); }
+    }
+
+    ul.fechas-list {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+  &lt;/style&gt;
+  &lt;script type=&quot;module&quot; crossorigin src=&quot;/assets/index-BNWMmr2g.js&quot;&gt;&lt;/script&gt;
+  &lt;link rel=&quot;stylesheet&quot; crossorigin href=&quot;/assets/index-DAbjAgg4.css&quot;&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;div id=&quot;app&quot;&gt;
+    &lt;!-- Header / Nav --&gt;
+    &lt;header class=&quot;navbar&quot;&gt;
+      &lt;div class=&quot;container nav-content&quot;&gt;
+        &lt;div class=&quot;logo&quot; style=&quot;display: flex; align-items: center; gap: 1rem;&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal Logo&quot; width=&quot;200&quot; height=&quot;150&quot; /&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;nav class=&quot;nav-links&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot;&gt;Quiénes Somos&lt;/a&gt;
+          &lt;a href=&quot;#cursos&quot;&gt;Cursos y Fechas&lt;/a&gt;
+          &lt;a href=&quot;#acciones&quot;&gt;Acciones&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;div class=&quot;mobile-menu&quot;&gt;
+          &lt;span&gt;☰&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Hero Section --&gt;
+    &lt;section id=&quot;inicio&quot; class=&quot;hero&quot;
+      style=&quot;background-image: url(&#39;/42463223_2119675954960597_2585322690147516416_n.webp&#39;)&quot;&gt;
+      &lt;div class=&quot;hero-overlay&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;container hero-content&quot;&gt;
+        &lt;h1&gt;Educamos para &lt;br&gt;&lt;span&gt;Salvar Vidas&lt;/span&gt;&lt;/h1&gt;
+        &lt;p&gt;Capacitamos a profesionales y a la comunidad con los más altos estándares internacionales para crear un
+          futuro más seguro y preparado para todos.&lt;/p&gt;
+        &lt;div class=&quot;hero-buttons&quot;&gt;
+          &lt;a href=&quot;#cursos&quot; class=&quot;btn-primary&quot;&gt;Ver Cursos&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot; class=&quot;btn-secondary&quot;&gt;Nuestra Misión&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- About Section --&gt;
+    &lt;section id=&quot;quienes-somos&quot; class=&quot;about section&quot;&gt;
+      &lt;div class=&quot;container about-container&quot;&gt;
+        &lt;div class=&quot;about-text&quot;&gt;
+          &lt;h2&gt;Nuestra &lt;span class=&quot;highlight&quot;&gt;Misión&lt;/span&gt;&lt;/h2&gt;
+          &lt;p&gt;En &lt;strong&gt;Fundación Vittal&lt;/strong&gt;, creemos que la educación en salud es el pilar de una comunidad fuerte
+            y resiliente. Trabajamos incansablemente para llevar herramientas vitales, como la Reanimación
+            Cardiopulmonar (RCP), cursos BLS y ACLS.&lt;/p&gt;
+          &lt;p&gt;Nuestra visión es un mundo donde cada persona tenga el conocimiento y la confianza para actuar en una
+            emergencia y salvar una vida.&lt;/p&gt;
+          &lt;div class=&quot;stats&quot;&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+5000&lt;/h3&gt;
+              &lt;p&gt;Alumnos capacitados&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;120&lt;/h3&gt;
+              &lt;p&gt;Escuelas visitadas&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+50&lt;/h3&gt;
+              &lt;p&gt;Profesionales voluntarios&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;about-image&quot;&gt;
+          &lt;img src=&quot;/42697472_2119675948293931_6788080689024598016_n.webp&quot; alt=&quot;Equipo de Fundación Vittal&quot; width=&quot;750&quot; height=&quot;422&quot; loading=&quot;lazy&quot;&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Cursos Section --&gt;
+    &lt;section id=&quot;cursos&quot; class=&quot;section bg-light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Cursos y &lt;span class=&quot;highlight&quot;&gt;Capacitaciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+
+
+
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/getapp.webp&#39;);&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Soporte Vital Cardiovascular Avanzado (ACLS)&lt;/h3&gt;
+              &lt;p&gt;&lt;strong&gt;Fechas Disponibles (Viernes 9-18hs y Sábados 9-13hs):&lt;/strong&gt;&lt;/p&gt;
+              &lt;ul class=&quot;fechas-list&quot;&gt;
+                &lt;li&gt;15 y 16 de Marzo&lt;/li&gt;
+                &lt;li&gt;26 y 27 de Abril&lt;/li&gt;
+                &lt;li&gt;12 y 13 de Julio&lt;/li&gt;
+                &lt;li&gt;23 y 24 de Agosto&lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;p&gt;&lt;strong&gt;Requisitos:&lt;/strong&gt; Ser médico o enfermero de áreas críticas. Incluye certificación AHA.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;div
+          style=&quot;text-align: center; margin-top: 3rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-sm);&quot;&gt;
+          &lt;h3 style=&quot;color: var(--secondary); margin-bottom: 1rem;&quot;&gt;Información General&lt;/h3&gt;
+          &lt;p&gt;&lt;strong&gt;Lugar de dictado:&lt;/strong&gt; Fundación vittal. Av. Alvarez Thomas 1154, C.A.B.A.&lt;/p&gt;
+          &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Para mayor información contactarse al &lt;strong&gt;4556-2000&lt;/strong&gt;.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Actions Section --&gt;
+    &lt;section id=&quot;acciones&quot; class=&quot;actions section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Otras &lt;span class=&quot;highlight&quot;&gt;Acciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/483530307_1155900682990810_6432455247333604473_n.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;RCP en las Escuelas&lt;/h3&gt;
+              &lt;p&gt;Llevamos a nuestros profesionales a las aulas para enseñar reanimación cardiopulmonar a estudiantes de
+                forma interactiva.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/shutterstock.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Jornadas Comunitarias&lt;/h3&gt;
+              &lt;p&gt;Eventos en la comunidad para promover hábitos de vida saludables y prevención de enfermedades.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+
+
+    &lt;!-- Footer --&gt;
+    &lt;footer class=&quot;footer&quot;&gt;
+      &lt;div class=&quot;container footer-content&quot;&gt;
+        &lt;div class=&quot;footer-brand&quot;&gt;
+          &lt;div style=&quot;display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap;&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal&quot; width=&quot;200&quot; height=&quot;130&quot; loading=&quot;lazy&quot;
+              style=&quot;height: clamp(80px, 12vw, 130px); filter: brightness(0) invert(1);&quot; /&gt;
+            &lt;a href=&quot;https://www.vittal.com.ar/mkt-mailings/2026/resolucion/documento-fundacion.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+              style=&quot;font-size: 0.85rem; font-weight: 600; color: white; padding: 0.3rem 0.7rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.6);&quot;&gt;Resolución Particular IGJ N° 952&lt;/a&gt;
+          &lt;/div&gt;
+          &lt;p&gt;Educando para salvar vidas.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;footer-links&quot;&gt;
+          &lt;p&gt;&amp;copy; 2026 Fundación Vittal. Todos los derechos reservados.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;noscript&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;&lt;/noscript&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa, por lo que no es necesario realizar ningún cambio.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-5">Recuperado de la Caché</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets/index-DAbjAgg4.css</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses">WSTG-v42-ATHN-06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/525.html">CWE-525</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>El contenido se ha recuperado de una caché compartida. Si los datos de respuesta son sensibles, personales o específicos del usuario, esto puede resultar en la filtración de información sensible. En algunos casos, esto puede incluso resultar en que un usuario obtenga el control completo de la sesión de otro usuario, dependiendo de la configuración de los componentes de caché en uso en su entorno. Este problema se produce principalmente cuando los servidores de caché, como los &quot;proxy&quot;, están configurados en la red local. Esta configuración se encuentra típicamente en entornos corporativos o educativos, por ejemplo.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>La presencia de la cabecera &#39;Age&#39; indica que se está utilizando un servidor de caché compatible con HTTP/1.1.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (325 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets/index-DAbjAgg4.css HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1237 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383943
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline; filename=&quot;index-DAbjAgg4.css&quot;
+Content-Length: 6406
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/css; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;10aa45c5a405330deabe6e551f135deb&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::6jncl-1779321945732-586857f224ae
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6406 bytes)</summary>
+				
+				<pre><code>:root{--primary:#0055b8;--primary-hover:#003e85;--secondary:#1d3557;--secondary-hover:#457b9d;--accent:#a8dadc;--bg-color:#fff;--bg-light:#f8f9fa;--text-main:#2b2d42;--text-muted:#6c757d;--font-family:&quot;Outfit&quot;, system-ui, -apple-system, sans-serif;--border-radius:12px;--border-radius-lg:24px;--transition:all .3s cubic-bezier(.25, .8, .25, 1);--shadow-sm:0 4px 6px #0000000d;--shadow-md:0 10px 20px #00000014;--shadow-lg:0 20px 40px #0000001f}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-family);color:var(--text-main);background-color:var(--bg-color);line-height:1.6;overflow-x:hidden}h1,h2,h3,h4{font-weight:800;line-height:1.2}p{color:var(--text-muted);font-size:1.1rem;font-weight:400}a{color:inherit;transition:var(--transition);text-decoration:none}img{max-width:100%;height:auto;display:block}.container{width:90%;max-width:1200px;margin:0 auto}.section{padding:5rem 0}.bg-light{background-color:var(--bg-light)}.section-title{text-align:center;margin-bottom:3rem;font-size:2.5rem}.highlight{color:var(--primary)}.text-gradient{background:linear-gradient(135deg, var(--primary) 0%, #ff6b6b 100%);-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}.btn-primary,.btn-secondary{cursor:pointer;text-align:center;transition:var(--transition);border:none;border-radius:50px;padding:.8rem 1.8rem;font-weight:600;display:inline-block}.btn-primary{background-color:var(--primary);color:#fff;box-shadow:0 4px 15px #0055b84d}.btn-primary:hover{background-color:var(--primary-hover);transform:translateY(-2px);box-shadow:0 6px 20px #0055b866}.btn-secondary{color:#fff;background-color:#0000;border:2px solid #fff}.btn-secondary:hover{color:var(--text-main);background-color:#fff;transform:translateY(-2px)}.w-100{width:100%}.navbar{z-index:1000;width:100%;box-shadow:var(--shadow-sm);transition:var(--transition);background:#fffffffa;padding:1rem 0;position:fixed;top:0;left:0}.navbar .logo-text{color:var(--secondary)}.nav-content{justify-content:space-between;align-items:center;display:flex}.logo-text{color:#fff;letter-spacing:-.5px;transition:var(--transition);font-size:1.5rem;font-weight:800}.logo-highlight{color:var(--primary)}.nav-links{align-items:center;gap:2rem;display:flex}.nav-links a{color:var(--secondary);text-transform:uppercase;letter-spacing:.5px;font-size:.85rem;font-weight:700}.nav-links a:hover{opacity:1;color:var(--primary)}.mobile-menu{color:var(--secondary);cursor:pointer;font-size:1.8rem;display:none}.hero{background-image:url(/hero.png);background-position:50%;background-size:cover;background-attachment:fixed;align-items:center;min-height:100vh;padding-top:clamp(80px,12vw,120px);display:flex;position:relative}.hero-overlay{background:linear-gradient(135deg,#1d3557e6 0%,#1d355766 100%);position:absolute;inset:0}.hero-content{z-index:2;color:#fff;max-width:800px;position:relative}.hero h1{margin-bottom:1.5rem;font-size:4.5rem;animation:1s ease-out fadeInUp}.hero p{color:#e9ecef;margin-bottom:2.5rem;font-size:1.3rem;animation:1s ease-out .2s both fadeInUp}.hero-buttons{gap:1rem;animation:1s ease-out .4s both fadeInUp;display:flex}@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.about-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.about-text h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.about-text p{margin-bottom:1.5rem}.stats{border-top:1px solid #dee2e6;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem;padding-top:2.5rem;display:grid}.stat-item h3{color:var(--primary);margin-bottom:.2rem;font-size:2.2rem}.stat-item p{margin:0;font-size:.9rem}.about-image{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.about-image img{transition:transform .5s}.about-image:hover img{transform:scale(1.05)}.cards-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}.card{border-radius:var(--border-radius);box-shadow:var(--shadow-sm);transition:var(--transition);background:#fff;flex-direction:column;height:100%;display:flex;overflow:hidden}.card:hover{box-shadow:var(--shadow-md);transform:translateY(-10px)}.card-img{background-position:50%;background-size:cover;height:220px}.card-content{flex-direction:column;flex-grow:1;padding:2rem;display:flex}.card-content h3{color:var(--secondary);margin-bottom:1rem;font-size:1.5rem}.card-content p{flex-grow:1;margin-bottom:1.5rem}.card-link{color:var(--primary);align-items:center;font-weight:600;display:inline-flex}.card-link:hover{color:var(--primary-hover);transform:translate(5px)}.contact-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.contact-info h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.social-links{margin-top:2rem}.social-btn{background:var(--bg-light);border-radius:var(--border-radius);color:#1877f2;box-shadow:var(--shadow-sm);align-items:center;gap:.8rem;padding:1rem 1.5rem;font-weight:600;display:inline-flex}.social-btn:hover{box-shadow:var(--shadow-md);background:#fff;transform:translateY(-3px)}.contact-form{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);background:#fff;padding:2.5rem}.form-group{margin-bottom:1.5rem}.form-group label{color:var(--secondary);margin-bottom:.5rem;font-weight:600;display:block}.form-group input,.form-group textarea{border-radius:var(--border-radius);width:100%;transition:var(--transition);border:1px solid #ced4da;padding:1rem;font-family:inherit;font-size:1rem}.form-group input:focus,.form-group textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px #e639461a}.footer{background-color:var(--secondary);color:#fff;text-align:center;padding:3rem 0}.footer-brand .logo-text{color:#fff}.footer-brand p{color:#f8f9fa;margin-top:.5rem;margin-bottom:1rem}.footer-links p{color:#f8f9fa;font-size:.9rem}@media (width&lt;=992px){.hero h1{font-size:3.5rem}.about-container,.contact-container{grid-template-columns:1fr;gap:3rem}}@media (width&lt;=768px){.nav-links{background:#fff;flex-direction:column;gap:1.5rem;width:100%;padding:1.5rem 0;display:none;position:absolute;top:100%;left:0;box-shadow:0 10px 20px #0000001a}.nav-links.active{display:flex}.mobile-menu{display:block}.hero h1{font-size:2.8rem}.hero-buttons{flex-direction:column}.stats{text-align:center;grid-template-columns:1fr}}
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Age: 383943</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Válida que la respuesta no contenga información confidencial, personal o específica del usuario. Si es así, considere el uso de los siguientes encabezados de respuesta HTTP para limitar o evitar que otro usuario almacene y recupere el contenido de la memoria caché:</p>
+
+<p>Cache-Control: no-cache, no-store, must-revalidate, private</p>
+
+<p>Pragma: no-cache</p>
+
+<p>Expires: 0</p>
+
+<p>Esta configuración indica a los servidores de almacenamiento en caché compatibles con HTTP 1.0 y HTTP 1.1 que no almacenen la respuesta ni la recuperen (sin validación) de la memoria caché en respuesta a una solicitud similar.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-1">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Baja</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-4">Divulgación de información - Comentarios sospechosos</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets/index-BNWMmr2g.js</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage">WSTG-v42-INFO-05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html">OWASP_2017_A03</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/615.html">CWE-615</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The response appears to contain suspicious comments which may help an attacker.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>The following pattern was used: \bFROM\b and was detected in likely comment: &quot;//va.vercel-scripts.com/v1/script.debug.js`:e.basePath?u(`${e.basePath}/insights/script.js`):`/_vercel/insights/script.js`}funct&quot;, see evidence field for the suspicious comment/snippet.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (324 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets/index-BNWMmr2g.js HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1250 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383944
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline; filename=&quot;index-BNWMmr2g.js&quot;
+Content-Length: 3464
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: application/javascript; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;69834ed88afc46a3e9cd5a3b25b5ddbf&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::6pg56-1779321945735-5dd5e7401575
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3464 bytes)</summary>
+				
+				<pre><code>(function(){let e=document.createElement(`link`).relList;if(e&amp;&amp;e.supports&amp;&amp;e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel=&quot;modulepreload&quot;]`))n(e);new MutationObserver(e=&gt;{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&amp;&amp;e.rel===`modulepreload`&amp;&amp;n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&amp;&amp;(t.integrity=e.integrity),e.referrerPolicy&amp;&amp;(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=()=&gt;{window.va||(window.va=function(...e){window.vaq||(window.vaq=[]),window.vaq.push(e)})},t=`@vercel/analytics`,n=`2.0.1`;function r(){return typeof window&lt;`u`}function i(){try{let e=`production`;if(e===`development`||e===`test`)return`development`}catch{}return`production`}function a(e=`auto`){if(e===`auto`){window.vam=i();return}window.vam=e}function o(){return(r()?window.vam:i())||`production`}function s(){return o()===`development`}function c(e){return e.scriptSrc?u(e.scriptSrc):s()?`https://va.vercel-scripts.com/v1/script.debug.js`:e.basePath?u(`${e.basePath}/insights/script.js`):`/_vercel/insights/script.js`}function l(e,r){let i=e;if(r)try{i={...JSON.parse(r)?.analytics,...e}}catch{}a(i.mode);let o={sdkn:t+(i.framework?`/${i.framework}`:``),sdkv:n};return i.disableAutoTrack&amp;&amp;(o.disableAutoTrack=`1`),i.viewEndpoint&amp;&amp;(o.viewEndpoint=u(i.viewEndpoint)),i.eventEndpoint&amp;&amp;(o.eventEndpoint=u(i.eventEndpoint)),i.sessionEndpoint&amp;&amp;(o.sessionEndpoint=u(i.sessionEndpoint)),s()&amp;&amp;i.debug===!1&amp;&amp;(o.debug=`false`),i.dsn&amp;&amp;(o.dsn=i.dsn),i.endpoint?o.endpoint=i.endpoint:i.basePath&amp;&amp;(o.endpoint=u(`${i.basePath}/insights`)),{beforeSend:i.beforeSend,src:c(i),dataset:o}}function u(e){return e.startsWith(`http://`)||e.startsWith(`https://`)||e.startsWith(`/`)?e:`/${e}`}function d(t={debug:!0},n){var i;if(!r())return;let{beforeSend:a,src:o,dataset:c}=l(t,n);if(e(),a&amp;&amp;((i=window.va)==null||i.call(window,`beforeSend`,a)),document.head.querySelector(`script[src*=&quot;${o}&quot;]`))return;let u=document.createElement(`script`);u.src=o;for(let[e,t]of Object.entries(c))u.dataset[e]=t;u.defer=!0,u.onerror=()=&gt;{let e=s()?`Please check if any ad blockers are enabled and try again.`:`Be sure to enable Web Analytics for your project and deploy again. See https://vercel.com/docs/analytics/quickstart for more information.`;console.log(`[Vercel Web Analytics] Failed to load script from ${o}. ${e}`)},document.head.appendChild(u)}d();var f=document.querySelector(`.navbar`);window.addEventListener(`scroll`,()=&gt;{window.scrollY&gt;50?f.classList.add(`scrolled`):f.classList.remove(`scrolled`)});var p=document.querySelector(`.mobile-menu`),m=document.querySelector(`.nav-links`);p&amp;&amp;m&amp;&amp;(p.addEventListener(`click`,()=&gt;{m.classList.toggle(`active`)}),m.querySelectorAll(`a`).forEach(e=&gt;{e.addEventListener(`click`,()=&gt;{m.classList.remove(`active`)})})),document.querySelectorAll(`a[href^=&quot;#&quot;]`).forEach(e=&gt;{e.addEventListener(`click`,function(e){e.preventDefault();let t=this.getAttribute(`href`);if(t===`#`)return;let n=document.querySelector(t);n&amp;&amp;n.scrollIntoView({behavior:`smooth`})})});var h=document.getElementById(`form-contacto`);h&amp;&amp;h.addEventListener(`submit`,e=&gt;{e.preventDefault(),alert(`¡Gracias por tu mensaje! Nos pondremos en contacto pronto.`),h.reset()});</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>from</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Eliminar todos los comentarios que muestren información que pueda ayudar a un atacante y solucionar el problema al que se refieren.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-6">Reexaminar las Directivas de Control de Caché</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses">WSTG-v42-ATHN-06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/525.html">CWE-525</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La cabecera cache-control no se ha configurado correctamente o falta, lo que permite al navegador y a los proxies almacenar contenido en caché. Para activos estáticos como css, js, o archivos de imagen esto puede ser intencionado, sin embargo, los recursos deben ser revisados para asegurar que ningún contenido sensible será cacheado.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (254 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/ HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1207 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 383944
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 8598
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://fonts.googleapis.com; font-src &#39;self&#39; https://fonts.gstatic.com; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/html; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Date: Thu, 21 May 2026 00:05:45 GMT
+Etag: &quot;0c0c6f2063202a8daab4ffb999305071&quot;
+Last-Modified: Sat, 16 May 2026 13:26:41 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::gghjp-1779321945551-49dbadbad619
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8598 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;/vite.svg&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Fundación Vittal - Educamos para salvar vidas. Cursos de RCP, BLS, ACLS.&quot; /&gt;
+  &lt;title&gt;Fundación Vittal | Salvando vidas, educando al futuro&lt;/title&gt;
+  &lt;!-- Google Fonts - carga diferida (no bloqueante) --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link rel=&quot;preload&quot; as=&quot;style&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot; media=&quot;print&quot; onload=&quot;this.media=&#39;all&#39;&quot;&gt;
+  &lt;noscript&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;display=swap&quot;&gt;&lt;/noscript&gt;
+  &lt;style&gt;
+    .logo img {
+      height: clamp(35px, 5vw, 55px);
+      vertical-align: middle;
+      transition: all 0.3s ease;
+      animation: heartbeat 2s infinite;
+    }
+
+    .logo a {
+      position: relative;
+      display: inline-flex;
+      overflow: hidden;
+    }
+
+    .logo a::after {
+      content: &#39;&#39;;
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-25deg);
+      animation: shine-sweep 4s infinite;
+      z-index: 2;
+    }
+
+    @keyframes shine-sweep {
+      0%, 80% { left: -100%; }
+      90% { left: 200%; }
+      100% { left: 200%; }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.08); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.08); }
+      60%, 100% { transform: scale(1); }
+    }
+
+    ul.fechas-list {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+  &lt;/style&gt;
+  &lt;script type=&quot;module&quot; crossorigin src=&quot;/assets/index-BNWMmr2g.js&quot;&gt;&lt;/script&gt;
+  &lt;link rel=&quot;stylesheet&quot; crossorigin href=&quot;/assets/index-DAbjAgg4.css&quot;&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;div id=&quot;app&quot;&gt;
+    &lt;!-- Header / Nav --&gt;
+    &lt;header class=&quot;navbar&quot;&gt;
+      &lt;div class=&quot;container nav-content&quot;&gt;
+        &lt;div class=&quot;logo&quot; style=&quot;display: flex; align-items: center; gap: 1rem;&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal Logo&quot; width=&quot;200&quot; height=&quot;150&quot; /&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;nav class=&quot;nav-links&quot;&gt;
+          &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot;&gt;Quiénes Somos&lt;/a&gt;
+          &lt;a href=&quot;#cursos&quot;&gt;Cursos y Fechas&lt;/a&gt;
+          &lt;a href=&quot;#acciones&quot;&gt;Acciones&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;div class=&quot;mobile-menu&quot;&gt;
+          &lt;span&gt;☰&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Hero Section --&gt;
+    &lt;section id=&quot;inicio&quot; class=&quot;hero&quot;
+      style=&quot;background-image: url(&#39;/42463223_2119675954960597_2585322690147516416_n.webp&#39;)&quot;&gt;
+      &lt;div class=&quot;hero-overlay&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;container hero-content&quot;&gt;
+        &lt;h1&gt;Educamos para &lt;br&gt;&lt;span&gt;Salvar Vidas&lt;/span&gt;&lt;/h1&gt;
+        &lt;p&gt;Capacitamos a profesionales y a la comunidad con los más altos estándares internacionales para crear un
+          futuro más seguro y preparado para todos.&lt;/p&gt;
+        &lt;div class=&quot;hero-buttons&quot;&gt;
+          &lt;a href=&quot;#cursos&quot; class=&quot;btn-primary&quot;&gt;Ver Cursos&lt;/a&gt;
+          &lt;a href=&quot;#quienes-somos&quot; class=&quot;btn-secondary&quot;&gt;Nuestra Misión&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- About Section --&gt;
+    &lt;section id=&quot;quienes-somos&quot; class=&quot;about section&quot;&gt;
+      &lt;div class=&quot;container about-container&quot;&gt;
+        &lt;div class=&quot;about-text&quot;&gt;
+          &lt;h2&gt;Nuestra &lt;span class=&quot;highlight&quot;&gt;Misión&lt;/span&gt;&lt;/h2&gt;
+          &lt;p&gt;En &lt;strong&gt;Fundación Vittal&lt;/strong&gt;, creemos que la educación en salud es el pilar de una comunidad fuerte
+            y resiliente. Trabajamos incansablemente para llevar herramientas vitales, como la Reanimación
+            Cardiopulmonar (RCP), cursos BLS y ACLS.&lt;/p&gt;
+          &lt;p&gt;Nuestra visión es un mundo donde cada persona tenga el conocimiento y la confianza para actuar en una
+            emergencia y salvar una vida.&lt;/p&gt;
+          &lt;div class=&quot;stats&quot;&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+5000&lt;/h3&gt;
+              &lt;p&gt;Alumnos capacitados&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;120&lt;/h3&gt;
+              &lt;p&gt;Escuelas visitadas&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;stat-item&quot;&gt;
+              &lt;h3&gt;+50&lt;/h3&gt;
+              &lt;p&gt;Profesionales voluntarios&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;about-image&quot;&gt;
+          &lt;img src=&quot;/42697472_2119675948293931_6788080689024598016_n.webp&quot; alt=&quot;Equipo de Fundación Vittal&quot; width=&quot;750&quot; height=&quot;422&quot; loading=&quot;lazy&quot;&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Cursos Section --&gt;
+    &lt;section id=&quot;cursos&quot; class=&quot;section bg-light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Cursos y &lt;span class=&quot;highlight&quot;&gt;Capacitaciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+
+
+
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/getapp.webp&#39;);&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Soporte Vital Cardiovascular Avanzado (ACLS)&lt;/h3&gt;
+              &lt;p&gt;&lt;strong&gt;Fechas Disponibles (Viernes 9-18hs y Sábados 9-13hs):&lt;/strong&gt;&lt;/p&gt;
+              &lt;ul class=&quot;fechas-list&quot;&gt;
+                &lt;li&gt;15 y 16 de Marzo&lt;/li&gt;
+                &lt;li&gt;26 y 27 de Abril&lt;/li&gt;
+                &lt;li&gt;12 y 13 de Julio&lt;/li&gt;
+                &lt;li&gt;23 y 24 de Agosto&lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;p&gt;&lt;strong&gt;Requisitos:&lt;/strong&gt; Ser médico o enfermero de áreas críticas. Incluye certificación AHA.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;div
+          style=&quot;text-align: center; margin-top: 3rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-sm);&quot;&gt;
+          &lt;h3 style=&quot;color: var(--secondary); margin-bottom: 1rem;&quot;&gt;Información General&lt;/h3&gt;
+          &lt;p&gt;&lt;strong&gt;Lugar de dictado:&lt;/strong&gt; Fundación vittal. Av. Alvarez Thomas 1154, C.A.B.A.&lt;/p&gt;
+          &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Para mayor información contactarse al &lt;strong&gt;4556-2000&lt;/strong&gt;.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Actions Section --&gt;
+    &lt;section id=&quot;acciones&quot; class=&quot;actions section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2 class=&quot;section-title&quot;&gt;Otras &lt;span class=&quot;highlight&quot;&gt;Acciones&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class=&quot;cards-grid&quot;&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/483530307_1155900682990810_6432455247333604473_n.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;RCP en las Escuelas&lt;/h3&gt;
+              &lt;p&gt;Llevamos a nuestros profesionales a las aulas para enseñar reanimación cardiopulmonar a estudiantes de
+                forma interactiva.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;card&quot;&gt;
+            &lt;div class=&quot;card-img&quot;
+              style=&quot;background-image: url(&#39;/shutterstock.webp&#39;)&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;card-content&quot;&gt;
+              &lt;h3&gt;Jornadas Comunitarias&lt;/h3&gt;
+              &lt;p&gt;Eventos en la comunidad para promover hábitos de vida saludables y prevención de enfermedades.&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+
+
+    &lt;!-- Footer --&gt;
+    &lt;footer class=&quot;footer&quot;&gt;
+      &lt;div class=&quot;container footer-content&quot;&gt;
+        &lt;div class=&quot;footer-brand&quot;&gt;
+          &lt;div style=&quot;display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap;&quot;&gt;
+            &lt;img src=&quot;/logo.svg&quot; alt=&quot;Fundación Vittal&quot; width=&quot;200&quot; height=&quot;130&quot; loading=&quot;lazy&quot;
+              style=&quot;height: clamp(80px, 12vw, 130px); filter: brightness(0) invert(1);&quot; /&gt;
+            &lt;a href=&quot;https://www.vittal.com.ar/mkt-mailings/2026/resolucion/documento-fundacion.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+              style=&quot;font-size: 0.85rem; font-weight: 600; color: white; padding: 0.3rem 0.7rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.6);&quot;&gt;Resolución Particular IGJ N° 952&lt;/a&gt;
+          &lt;/div&gt;
+          &lt;p&gt;Educando para salvar vidas.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;footer-links&quot;&gt;
+          &lt;p&gt;&amp;copy; 2026 Fundación Vittal. Todos los derechos reservados.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>cache-control</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>public, max-age=0, must-revalidate</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Para contenido seguro, asegúrese de que la cabecera HTTP cache-control está configurada con «no-cache, no-store, must-revalidate». Si un activo debe almacenarse en caché, considere establecer las directivas «public, max-age, immutable».</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>CSP: style-src unsafe-inline</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10055/">CSP</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
+										<li><a
+											href="https://caniuse.com/#search=content+security+policy">https://caniuse.com/#search=content+security+policy</a></li>
+										<li><a
+											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
+										<li><a
+											href="https://github.com/HtmlUnit/htmlunit-csp">https://github.com/HtmlUnit/htmlunit-csp</a></li>
+										<li><a
+											href="https://web.dev/articles/csp#resource-options">https://web.dev/articles/csp#resource-options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Configuración Incorrecta Cross-Domain</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10098/">Configuración Incorrecta Cross-Domain</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/264.html">264</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>14</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy">https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Sub Resource Integrity Attribute Missing</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/90003/">Sub Resource Integrity Attribute Missing</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/345.html">345</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity">https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-3">
+						<h4>Aplicación Web Moderna</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10109/">Aplicación Web Moderna</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-4">
+						<h4>Divulgación de información - Comentarios sospechosos</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10027/">Divulgación de información - Comentarios sospechosos</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/615.html">615</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-5">
+						<h4>Recuperado de la Caché</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10050/">Recuperado de la Caché</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/525.html">525</a></td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc7234">https://datatracker.ietf.org/doc/html/rfc7234</a></li>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc7231">https://datatracker.ietf.org/doc/html/rfc7231</a></li>
+										<li><a
+											href="https://www.rfc-editor.org/rfc/rfc9110.html">https://www.rfc-editor.org/rfc/rfc9110.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-6">
+						<h4>Reexaminar las Directivas de Control de Caché</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10015/">Reexaminar las Directivas de Control de Caché</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/525.html">525</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#web-content-caching">https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#web-content-caching</a></li>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control</a></li>
+										<li><a
+											href="https://grayduck.mn/2021/09/13/cache-control-recommendations/">https://grayduck.mn/2021/09/13/cache-control-recommendations/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+

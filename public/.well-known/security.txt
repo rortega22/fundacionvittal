@@ -1,0 +1,17 @@
+# =================================================================
+# Fichero de políticas de seguridad para vittal.com.ar
+# Por favor, reporta cualquier vulnerabilidad que encuentres a 
+# través de los canales que se detallan a continuación.
+# =================================================================
+
+# URL canónica del sitio web.
+Canonical: https://www.fundacionvittal.org.ar/.well-known/security.txt
+
+# Correo electrónico para reportes de seguridad.
+Contact: mailto:ciberseguridad@vittal.com.ar
+
+# Idiomas preferidos para la comunicación.
+Preferred-Languages: es, en
+
+# Fecha de expiración del fichero.
+Expires: 2027-06-01T17:00:00.000Z

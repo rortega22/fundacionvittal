@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP por Informe de Escaneo Checkmarx</title>
+<link
+	href="2026-05-26-ZAP-Report2fundacion2/normalize/normalize.css" rel="stylesheet">
+<link
+	href="2026-05-26-ZAP-Report2fundacion2/themes/original/main.css" rel="stylesheet">
+<link
+	href="2026-05-26-ZAP-Report2fundacion2/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP por Informe de Escaneo Checkmarx</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="2026-05-26-ZAP-Report2fundacion2/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on mar 26 may 2026, at 18:59:57</span>
+		</p>
+		<p>ZAP Versión: 2.17.0</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(1)</span></a></li>
+							
+							
+							  
+							 
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(2)</span></a></li>
+							
+							
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">https://www.fundacionvittal.org.ar</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">Alto</span>, <span class="risk-level">Medio</span>, <span class="risk-level">Bajo</span>, <span class="risk-level">Informativo</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span>, <span class="confidence-level">Falso positivo</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">Confirmado por Usuario</th>
+							<th scope="col">Alta</th>
+							<th scope="col">Media</th>
+							<th scope="col">Baja</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">Alto</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medio</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Bajo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informativo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(66,7 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span class="additional-info-percentages">(66,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(100,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>Alto</span><br>  <span
+									class="additional-info-percentages">(= Alto)</span>  
+							</th>
+							<th scope="col">
+								<span>Medio</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medio)</span> 
+							</th>
+							<th scope="col">
+								<span>Bajo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Bajo)</span> 
+							</th>
+							<th scope="col">
+								<span>Informativo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informativo)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">https://www.fundacionvittal.org.ar</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(3)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">Configuración Incorrecta Cross-Domain</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(166,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Recuperado de la Caché</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(166,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">User Agent Fuzzer</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(166,7 %)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>3</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Razón</th>
+						<th scope="col">Site</th>
+						<th scope="col">Descripción</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Bajo</div>
+						</td>
+						<td>
+							<div>Advertencia</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP warnings logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>3   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>33 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>2 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>64 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type application/javascript</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/svg+xml</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/webp</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/css</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/plain</div>
+						</td>
+						<td align="center">
+							<div>44 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>9   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>https://www.fundacionvittal.org.ar</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>2 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">Configuración Incorrecta Cross-Domain</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets/index-BwzPjKjk.css</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/">OWASP_2025_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/264.html">CWE-264</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La carga de datos del navegador web puede ser posible, debido a una mala configuración de Cross Origin Resource Sharing (CORS) en el servidor web.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>La configuración incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuración errónea podría ser utilizada por un atacante para acceder a datos que están disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (325 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets/index-BwzPjKjk.css HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1190 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 1173
+Cache-Control: public, max-age=31536000, immutable
+Content-Disposition: inline; filename=&quot;index-BwzPjKjk.css&quot;
+Content-Length: 8363
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/css; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Date: Tue, 26 May 2026 21:59:12 GMT
+Etag: &quot;0ae7af3d0842d8db0fc7ddea92ac6d42&quot;
+Last-Modified: Tue, 26 May 2026 21:39:38 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: Accept-Encoding
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::zxvg6-1779832752083-520ecab82ad7
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8363 bytes)</summary>
+				
+				<pre><code>@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/Outfit-latin-ext.woff2)format(&quot;woff2&quot;);unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/Outfit-latin.woff2)format(&quot;woff2&quot;);unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--primary:#0055b8;--primary-hover:#003e85;--secondary:#1d3557;--secondary-hover:#457b9d;--accent:#a8dadc;--bg-color:#fff;--bg-light:#f8f9fa;--text-main:#2b2d42;--text-muted:#6c757d;--font-family:&quot;Outfit&quot;, system-ui, -apple-system, sans-serif;--border-radius:12px;--border-radius-lg:24px;--transition:all .3s cubic-bezier(.25, .8, .25, 1);--shadow-sm:0 4px 6px #0000000d;--shadow-md:0 10px 20px #00000014;--shadow-lg:0 20px 40px #0000001f}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-family);color:var(--text-main);background-color:var(--bg-color);line-height:1.6;overflow-x:hidden}h1,h2,h3,h4{font-weight:800;line-height:1.2}p{color:var(--text-muted);font-size:1.1rem;font-weight:400}a{color:inherit;transition:var(--transition);text-decoration:none}img{max-width:100%;height:auto;display:block}.container{width:90%;max-width:1200px;margin:0 auto}.section{padding:5rem 0}.bg-light{background-color:var(--bg-light)}.section-title{text-align:center;margin-bottom:3rem;font-size:2.5rem}.highlight{color:var(--primary)}.text-gradient{background:linear-gradient(135deg, var(--primary) 0%, #ff6b6b 100%);-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}.btn-primary,.btn-secondary{cursor:pointer;text-align:center;transition:var(--transition);border:none;border-radius:50px;padding:.8rem 1.8rem;font-weight:600;display:inline-block}.btn-primary{background-color:var(--primary);color:#fff;box-shadow:0 4px 15px #0055b84d}.btn-primary:hover{background-color:var(--primary-hover);transform:translateY(-2px);box-shadow:0 6px 20px #0055b866}.btn-secondary{color:#fff;background-color:#0000;border:2px solid #fff}.btn-secondary:hover{color:var(--text-main);background-color:#fff;transform:translateY(-2px)}.w-100{width:100%}.navbar{z-index:1000;width:100%;box-shadow:var(--shadow-sm);transition:var(--transition);background:#fffffffa;padding:1rem 0;position:fixed;top:0;left:0}.navbar .logo-text{color:var(--secondary)}.nav-content{justify-content:space-between;align-items:center;display:flex}.logo-text{color:#fff;letter-spacing:-.5px;transition:var(--transition);font-size:1.5rem;font-weight:800}.logo-highlight{color:var(--primary)}.nav-links{align-items:center;gap:2rem;display:flex}.nav-links a{color:var(--secondary);text-transform:uppercase;letter-spacing:.5px;font-size:.85rem;font-weight:700}.nav-links a:hover{opacity:1;color:var(--primary)}.mobile-menu{color:var(--secondary);cursor:pointer;font-size:1.8rem;display:none}.hero{background-image:url(/42463223_2119675954960597_2585322690147516416_n.webp);background-position:50%;background-size:cover;background-attachment:fixed;align-items:center;min-height:100vh;padding-top:clamp(80px,12vw,120px);display:flex;position:relative}.hero-overlay{background:linear-gradient(135deg,#1d3557e6 0%,#1d355766 100%);position:absolute;inset:0}.hero-content{z-index:2;color:#fff;max-width:800px;position:relative}.hero h1{margin-bottom:1.5rem;font-size:4.5rem;animation:1s ease-out fadeInUp}.hero p{color:#e9ecef;margin-bottom:2.5rem;font-size:1.3rem;animation:1s ease-out .2s both fadeInUp}.hero-buttons{gap:1rem;animation:1s ease-out .4s both fadeInUp;display:flex}@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.about-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.about-text h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.about-text p{margin-bottom:1.5rem}.stats{border-top:1px solid #dee2e6;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem;padding-top:2.5rem;display:grid}.stat-item h3{color:var(--primary);margin-bottom:.2rem;font-size:2.2rem}.stat-item p{margin:0;font-size:.9rem}.about-image{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.about-image img{transition:transform .5s}.about-image:hover img{transform:scale(1.05)}.cards-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}.card{border-radius:var(--border-radius);box-shadow:var(--shadow-sm);transition:var(--transition);background:#fff;flex-direction:column;height:100%;display:flex;overflow:hidden}.card:hover{box-shadow:var(--shadow-md);transform:translateY(-10px)}.card-img{background-position:50%;background-size:cover;height:220px}.card-img-acls{background-image:url(/getapp.webp)}.card-img-rcp{background-image:url(/483530307_1155900682990810_6432455247333604473_n.webp)}.card-img-jornadas{background-image:url(/shutterstock.webp)}.card-content{flex-direction:column;flex-grow:1;padding:2rem;display:flex}.card-content h3{color:var(--secondary);margin-bottom:1rem;font-size:1.5rem}.card-content p{flex-grow:1;margin-bottom:1.5rem}.card-link{color:var(--primary);align-items:center;font-weight:600;display:inline-flex}.card-link:hover{color:var(--primary-hover);transform:translate(5px)}.contact-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.contact-info h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.social-links{margin-top:2rem}.social-btn{background:var(--bg-light);border-radius:var(--border-radius);color:#1877f2;box-shadow:var(--shadow-sm);align-items:center;gap:.8rem;padding:1rem 1.5rem;font-weight:600;display:inline-flex}.social-btn:hover{box-shadow:var(--shadow-md);background:#fff;transform:translateY(-3px)}.contact-form{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);background:#fff;padding:2.5rem}.form-group{margin-bottom:1.5rem}.form-group label{color:var(--secondary);margin-bottom:.5rem;font-weight:600;display:block}.form-group input,.form-group textarea{border-radius:var(--border-radius);width:100%;transition:var(--transition);border:1px solid #ced4da;padding:1rem;font-family:inherit;font-size:1rem}.form-group input:focus,.form-group textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px #e639461a}.footer{background-color:var(--secondary);color:#fff;text-align:center;padding:3rem 0}.footer-brand .logo-text{color:#fff}.footer-brand p{color:#f8f9fa;margin-top:.5rem;margin-bottom:1rem}.footer-links p{color:#f8f9fa;font-size:.9rem}.info-general{text-align:center;box-shadow:var(--shadow-sm);background:#fff;border-radius:12px;margin-top:3rem;padding:2rem}.footer-brand-logo-container{flex-wrap:wrap;justify-content:center;align-items:center;gap:1.5rem;display:flex}.footer-logo{filter:brightness(0)invert();height:clamp(80px,12vw,130px)}.footer-resolucion{color:#fff;border:1px solid #fff9;border-radius:4px;padding:.3rem .7rem;font-size:.85rem;font-weight:600}@media (width&lt;=992px){.hero h1{font-size:3.5rem}.about-container,.contact-container{grid-template-columns:1fr;gap:3rem}}@media (width&lt;=768px){.nav-links{background:#fff;flex-direction:column;gap:1.5rem;width:100%;padding:1.5rem 0;display:none;position:absolute;top:100%;left:0;box-shadow:0 10px 20px #0000001a}.nav-links.active{display:flex}.mobile-menu{display:block}.hero h1{font-size:2.8rem}.hero-buttons{flex-direction:column}.stats{text-align:center;grid-template-columns:1fr}}.logo img{vertical-align:middle;height:clamp(35px,5vw,55px);transition:all .3s;animation:2s infinite heartbeat}.logo a{display:inline-flex;position:relative;overflow:hidden}.logo a:after{content:&quot;&quot;;z-index:2;background:linear-gradient(90deg,#fff0 0%,#fff9 50%,#fff0 100%);width:40%;height:100%;animation:4s infinite shine-sweep;position:absolute;top:0;left:-100%;transform:skew(-25deg)}@keyframes shine-sweep{0%,80%{left:-100%}90%{left:200%}to{left:200%}}@keyframes heartbeat{0%{transform:scale(1)}15%{transform:scale(1.08)}30%{transform:scale(1)}45%{transform:scale(1.08)}60%,to{transform:scale(1)}}ul.fechas-list{color:var(--text-muted);margin-bottom:1rem;margin-left:1.5rem}
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Access-Control-Allow-Origin: *</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que los datos confidenciales no estén disponibles de forma no autenticada (por ejemplo, mediante listas blancas de direcciones IP).</p>
+
+<p>Configure el encabezado HTTP &quot;Access-Control-Allow-Origin&quot; a un conjunto más restrictivo de dominios, o elimine todos los encabezados CORS por completo, para permitir que el navegador web aplique la Política del Mismo Origen (SOP) de una manera más restrictiva.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://www.fundacionvittal.org.ar</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Recuperado de la Caché</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets/index-BwzPjKjk.css</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/">OWASP_2025_A07</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/525.html">CWE-525</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/">OWASP_2021_A07</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses">WSTG-v42-ATHN-06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html">OWASP_2017_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>El contenido se ha recuperado de una caché compartida. Si los datos de respuesta son sensibles, personales o específicos del usuario, esto puede resultar en la filtración de información sensible. En algunos casos, esto puede incluso resultar en que un usuario obtenga el control completo de la sesión de otro usuario, dependiendo de la configuración de los componentes de caché en uso en su entorno. Este problema se produce principalmente cuando los servidores de caché, como los &quot;proxy&quot;, están configurados en la red local. Esta configuración se encuentra típicamente en entornos corporativos o educativos, por ejemplo.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>La presencia de la cabecera &#39;Age&#39; indica que se está utilizando un servidor de caché compatible con HTTP/1.1.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (325 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets/index-BwzPjKjk.css HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1190 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 1173
+Cache-Control: public, max-age=31536000, immutable
+Content-Disposition: inline; filename=&quot;index-BwzPjKjk.css&quot;
+Content-Length: 8363
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/css; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Date: Tue, 26 May 2026 21:59:12 GMT
+Etag: &quot;0ae7af3d0842d8db0fc7ddea92ac6d42&quot;
+Last-Modified: Tue, 26 May 2026 21:39:38 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: Accept-Encoding
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Cache: HIT
+X-Vercel-Id: gru1::zxvg6-1779832752083-520ecab82ad7
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (8363 bytes)</summary>
+				
+				<pre><code>@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/Outfit-latin-ext.woff2)format(&quot;woff2&quot;);unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/Outfit-latin.woff2)format(&quot;woff2&quot;);unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--primary:#0055b8;--primary-hover:#003e85;--secondary:#1d3557;--secondary-hover:#457b9d;--accent:#a8dadc;--bg-color:#fff;--bg-light:#f8f9fa;--text-main:#2b2d42;--text-muted:#6c757d;--font-family:&quot;Outfit&quot;, system-ui, -apple-system, sans-serif;--border-radius:12px;--border-radius-lg:24px;--transition:all .3s cubic-bezier(.25, .8, .25, 1);--shadow-sm:0 4px 6px #0000000d;--shadow-md:0 10px 20px #00000014;--shadow-lg:0 20px 40px #0000001f}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-family);color:var(--text-main);background-color:var(--bg-color);line-height:1.6;overflow-x:hidden}h1,h2,h3,h4{font-weight:800;line-height:1.2}p{color:var(--text-muted);font-size:1.1rem;font-weight:400}a{color:inherit;transition:var(--transition);text-decoration:none}img{max-width:100%;height:auto;display:block}.container{width:90%;max-width:1200px;margin:0 auto}.section{padding:5rem 0}.bg-light{background-color:var(--bg-light)}.section-title{text-align:center;margin-bottom:3rem;font-size:2.5rem}.highlight{color:var(--primary)}.text-gradient{background:linear-gradient(135deg, var(--primary) 0%, #ff6b6b 100%);-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}.btn-primary,.btn-secondary{cursor:pointer;text-align:center;transition:var(--transition);border:none;border-radius:50px;padding:.8rem 1.8rem;font-weight:600;display:inline-block}.btn-primary{background-color:var(--primary);color:#fff;box-shadow:0 4px 15px #0055b84d}.btn-primary:hover{background-color:var(--primary-hover);transform:translateY(-2px);box-shadow:0 6px 20px #0055b866}.btn-secondary{color:#fff;background-color:#0000;border:2px solid #fff}.btn-secondary:hover{color:var(--text-main);background-color:#fff;transform:translateY(-2px)}.w-100{width:100%}.navbar{z-index:1000;width:100%;box-shadow:var(--shadow-sm);transition:var(--transition);background:#fffffffa;padding:1rem 0;position:fixed;top:0;left:0}.navbar .logo-text{color:var(--secondary)}.nav-content{justify-content:space-between;align-items:center;display:flex}.logo-text{color:#fff;letter-spacing:-.5px;transition:var(--transition);font-size:1.5rem;font-weight:800}.logo-highlight{color:var(--primary)}.nav-links{align-items:center;gap:2rem;display:flex}.nav-links a{color:var(--secondary);text-transform:uppercase;letter-spacing:.5px;font-size:.85rem;font-weight:700}.nav-links a:hover{opacity:1;color:var(--primary)}.mobile-menu{color:var(--secondary);cursor:pointer;font-size:1.8rem;display:none}.hero{background-image:url(/42463223_2119675954960597_2585322690147516416_n.webp);background-position:50%;background-size:cover;background-attachment:fixed;align-items:center;min-height:100vh;padding-top:clamp(80px,12vw,120px);display:flex;position:relative}.hero-overlay{background:linear-gradient(135deg,#1d3557e6 0%,#1d355766 100%);position:absolute;inset:0}.hero-content{z-index:2;color:#fff;max-width:800px;position:relative}.hero h1{margin-bottom:1.5rem;font-size:4.5rem;animation:1s ease-out fadeInUp}.hero p{color:#e9ecef;margin-bottom:2.5rem;font-size:1.3rem;animation:1s ease-out .2s both fadeInUp}.hero-buttons{gap:1rem;animation:1s ease-out .4s both fadeInUp;display:flex}@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.about-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.about-text h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.about-text p{margin-bottom:1.5rem}.stats{border-top:1px solid #dee2e6;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem;padding-top:2.5rem;display:grid}.stat-item h3{color:var(--primary);margin-bottom:.2rem;font-size:2.2rem}.stat-item p{margin:0;font-size:.9rem}.about-image{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.about-image img{transition:transform .5s}.about-image:hover img{transform:scale(1.05)}.cards-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;display:grid}.card{border-radius:var(--border-radius);box-shadow:var(--shadow-sm);transition:var(--transition);background:#fff;flex-direction:column;height:100%;display:flex;overflow:hidden}.card:hover{box-shadow:var(--shadow-md);transform:translateY(-10px)}.card-img{background-position:50%;background-size:cover;height:220px}.card-img-acls{background-image:url(/getapp.webp)}.card-img-rcp{background-image:url(/483530307_1155900682990810_6432455247333604473_n.webp)}.card-img-jornadas{background-image:url(/shutterstock.webp)}.card-content{flex-direction:column;flex-grow:1;padding:2rem;display:flex}.card-content h3{color:var(--secondary);margin-bottom:1rem;font-size:1.5rem}.card-content p{flex-grow:1;margin-bottom:1.5rem}.card-link{color:var(--primary);align-items:center;font-weight:600;display:inline-flex}.card-link:hover{color:var(--primary-hover);transform:translate(5px)}.contact-container{grid-template-columns:1fr 1fr;align-items:center;gap:4rem;display:grid}.contact-info h2{color:var(--secondary);margin-bottom:1.5rem;font-size:2.5rem}.social-links{margin-top:2rem}.social-btn{background:var(--bg-light);border-radius:var(--border-radius);color:#1877f2;box-shadow:var(--shadow-sm);align-items:center;gap:.8rem;padding:1rem 1.5rem;font-weight:600;display:inline-flex}.social-btn:hover{box-shadow:var(--shadow-md);background:#fff;transform:translateY(-3px)}.contact-form{border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);background:#fff;padding:2.5rem}.form-group{margin-bottom:1.5rem}.form-group label{color:var(--secondary);margin-bottom:.5rem;font-weight:600;display:block}.form-group input,.form-group textarea{border-radius:var(--border-radius);width:100%;transition:var(--transition);border:1px solid #ced4da;padding:1rem;font-family:inherit;font-size:1rem}.form-group input:focus,.form-group textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px #e639461a}.footer{background-color:var(--secondary);color:#fff;text-align:center;padding:3rem 0}.footer-brand .logo-text{color:#fff}.footer-brand p{color:#f8f9fa;margin-top:.5rem;margin-bottom:1rem}.footer-links p{color:#f8f9fa;font-size:.9rem}.info-general{text-align:center;box-shadow:var(--shadow-sm);background:#fff;border-radius:12px;margin-top:3rem;padding:2rem}.footer-brand-logo-container{flex-wrap:wrap;justify-content:center;align-items:center;gap:1.5rem;display:flex}.footer-logo{filter:brightness(0)invert();height:clamp(80px,12vw,130px)}.footer-resolucion{color:#fff;border:1px solid #fff9;border-radius:4px;padding:.3rem .7rem;font-size:.85rem;font-weight:600}@media (width&lt;=992px){.hero h1{font-size:3.5rem}.about-container,.contact-container{grid-template-columns:1fr;gap:3rem}}@media (width&lt;=768px){.nav-links{background:#fff;flex-direction:column;gap:1.5rem;width:100%;padding:1.5rem 0;display:none;position:absolute;top:100%;left:0;box-shadow:0 10px 20px #0000001a}.nav-links.active{display:flex}.mobile-menu{display:block}.hero h1{font-size:2.8rem}.hero-buttons{flex-direction:column}.stats{text-align:center;grid-template-columns:1fr}}.logo img{vertical-align:middle;height:clamp(35px,5vw,55px);transition:all .3s;animation:2s infinite heartbeat}.logo a{display:inline-flex;position:relative;overflow:hidden}.logo a:after{content:&quot;&quot;;z-index:2;background:linear-gradient(90deg,#fff0 0%,#fff9 50%,#fff0 100%);width:40%;height:100%;animation:4s infinite shine-sweep;position:absolute;top:0;left:-100%;transform:skew(-25deg)}@keyframes shine-sweep{0%,80%{left:-100%}90%{left:200%}to{left:200%}}@keyframes heartbeat{0%{transform:scale(1)}15%{transform:scale(1.08)}30%{transform:scale(1)}45%{transform:scale(1.08)}60%,to{transform:scale(1)}}ul.fechas-list{color:var(--text-muted);margin-bottom:1rem;margin-left:1.5rem}
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Age: 1173</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Válida que la respuesta no contenga información confidencial, personal o específica del usuario. Si es así, considere el uso de los siguientes encabezados de respuesta HTTP para limitar o evitar que otro usuario almacene y recupere el contenido de la memoria caché:</p>
+
+<p>Cache-Control: no-cache, no-store, must-revalidate, private</p>
+
+<p>Pragma: no-cache</p>
+
+<p>Expires: 0</p>
+
+<p>Esta configuración indica a los servidores de almacenamiento en caché compatibles con HTTP 1.0 y HTTP 1.1 que no almacenen la respuesta ni la recuperen (sin validación) de la memoria caché en respuesta a una solicitud similar.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">User Agent Fuzzer</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET https://www.fundacionvittal.org.ar/assets</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					 <span>CUSTOM_PAYLOADS = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Compare las diferencias en la respuesta según el fuzzeo de User Agent (por ejemplo, sitios móviles, acceso como un motor de búsqueda). Compara el código de estado de la respuesta y el hash del cuerpo de la respuesta con la respuesta original.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (245 bytes)</summary>
+				
+				<pre><code>GET https://www.fundacionvittal.org.ar/assets HTTP/1.1
+host: www.fundacionvittal.org.ar
+user-agent: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+pragma: no-cache
+cache-control: no-cache
+referer: https://www.fundacionvittal.org.ar/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (966 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 404 Not Found
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 79
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; https://va.vercel-scripts.com; connect-src &#39;self&#39; https://vitals.vercel-insights.com https://vitals.vercel-analytics.com; style-src &#39;self&#39;; font-src &#39;self&#39;; img-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;none&#39;; upgrade-insecure-requests;
+Content-Type: text/plain; charset=utf-8
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Date: Tue, 26 May 2026 21:59:24 GMT
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Vercel-Error: NOT_FOUND
+X-Vercel-Id: gru1::98xxt-1779832764615-e8d80d7dd23e
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (79 bytes)</summary>
+				
+				<pre><code>The page could not be found
+
+NOT_FOUND
+
+gru1::98xxt-1779832764615-e8d80d7dd23e
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>Header User-Agent</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Attack</th>
+		<td><pre><code>Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)</code></pre></td>
+	</tr>
+	
+	
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>Configuración Incorrecta Cross-Domain</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10098/">Configuración Incorrecta Cross-Domain</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/264.html">264</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>14</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy">https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Recuperado de la Caché</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10050/">Recuperado de la Caché</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/525.html">525</a></td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc7234">https://datatracker.ietf.org/doc/html/rfc7234</a></li>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc7231">https://datatracker.ietf.org/doc/html/rfc7231</a></li>
+										<li><a
+											href="https://www.rfc-editor.org/rfc/rfc9110.html">https://www.rfc-editor.org/rfc/rfc9110.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>User Agent Fuzzer</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by an active scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10104/">User Agent Fuzzer</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/wstg">https://owasp.org/wstg</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+

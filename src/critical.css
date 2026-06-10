@@ -1,0 +1,48 @@
+/* Critical styles for navbar logo and animations */
+/* Moved from inline <style> in index.html to eliminate CSP unsafe-inline */
+
+.logo img {
+  height: clamp(35px, 5vw, 55px);
+  vertical-align: middle;
+  transition: all 0.3s ease;
+  animation: heartbeat 2s infinite;
+}
+
+.logo a {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.logo a::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-25deg);
+  animation: shine-sweep 4s infinite;
+  z-index: 2;
+}
+
+@keyframes shine-sweep {
+  0%, 80% { left: -100%; }
+  90% { left: 200%; }
+  100% { left: 200%; }
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  15% { transform: scale(1.08); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.08); }
+  60%, 100% { transform: scale(1); }
+}
+
+ul.fechas-list {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+}
