@@ -4,7 +4,11 @@ import { inject } from '@vercel/analytics';
 
 
 // Initialize Vercel Analytics
-inject();
+// Automatically detects environment and tracks page views
+inject({
+  mode: import.meta.env.MODE === 'development' ? 'development' : 'production',
+  debug: import.meta.env.MODE === 'development'
+});
 
 // Navbar Scroll Effect
 const navbar = document.querySelector('.navbar');
